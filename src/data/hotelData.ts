@@ -1,4 +1,4 @@
-import { HotelInfo, HeroContent, ContentSectionData, PoolSectionData } from '@/types';
+import { HotelInfo, HeroContent, ContentSectionData, PoolSectionData, RoomType, RatePlan, RoomAmenity, WindowView } from '@/types';
 
 export const hotelInfo: HotelInfo = {
   name: "Suncity Hotel & Spa",
@@ -75,6 +75,160 @@ export const poolSectionData: PoolSectionData = {
     }
   ]
 };
+
+export const roomTypes: RoomType[] = [
+  // SUPERIOR Rooms (3 instances)
+  {
+    id: 'superior-1',
+    name: 'SUPERIOR',
+    price: 208,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-1-1.png',
+    bedType: 'Twin Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  },
+  {
+    id: 'superior-2',
+    name: 'SUPERIOR',
+    price: 208,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-1-2.png',
+    bedType: 'Twin Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  },
+  {
+    id: 'superior-3',
+    name: 'SUPERIOR',
+    price: 208,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-1-1.png',
+    bedType: 'Twin Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  },
+  // DELUX QUEEN Rooms (3 instances)
+  {
+    id: 'delux-queen-1',
+    name: 'DELUX QUEEN',
+    price: 225,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-2-1.png',
+    bedType: 'Queen Bed',
+    windowView: 'Garden View',
+    hasBalcony: true
+  },
+  {
+    id: 'delux-queen-2',
+    name: 'DELUX QUEEN',
+    price: 225,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-2-2.png',
+    bedType: 'Queen Bed',
+    windowView: 'Garden View',
+    hasBalcony: true
+  },
+  {
+    id: 'delux-queen-3',
+    name: 'DELUX QUEEN',
+    price: 225,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-2-1.png',
+    bedType: 'Queen Bed',
+    windowView: 'Garden View',
+    hasBalcony: true
+  },
+  // TRIPLE ROOM Rooms (3 instances)
+  {
+    id: 'triple-room-1',
+    name: 'TRIPLE ROOM',
+    price: 257,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-3-1.png',
+    bedType: 'Three Single Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  },
+  {
+    id: 'triple-room-2',
+    name: 'TRIPLE ROOM',
+    price: 257,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-3-2.png',
+    bedType: 'Three Single Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  },
+  {
+    id: 'triple-room-3',
+    name: 'TRIPLE ROOM',
+    price: 257,
+    capacity: 3,
+    area: 23,
+    roomCount: 1,
+    image: '/images/rooms-3-1.png',
+    bedType: 'Three Single Beds',
+    windowView: 'Garden View',
+    hasBalcony: false
+  }
+];
+
+export const ratePlans: RatePlan[] = [
+  {
+    id: 'rate-plan-free-checkup',
+    name: 'RATE PLAN WITH FREE CHECK-UP',
+    price: 208,
+    inclusions: {
+      fullBoard: true,
+      freeCancellation: true,
+      paymentOnArrival: true
+    },
+    services: ['WI-FI', 'Parking', 'Açıq və qapalı hovuzlar', 'Naftalan vannası', 'Parafin terapiyası', 'Physiotherapy', 'Check up'],
+    description: 'Comprehensive wellness package with medical check-up included'
+  },
+  {
+    id: 'bed-breakfast',
+    name: 'BED AND BREAKFAST',
+    price: 208,
+    inclusions: {
+      fullBoard: false,
+      freeCancellation: true,
+      paymentOnArrival: true
+    },
+    services: ['WI-FI', 'Parking'],
+    description: 'Basic accommodation with breakfast included'
+  }
+];
+
+export const roomAmenities: RoomAmenity[] = [
+  { id: 'air-conditioner', name: 'Kondisioner', icon: 'snowflake' },
+  { id: 'twin-beds', name: 'İki takyataqlı çarpayı', icon: 'bed' },
+  { id: 'hair-dryer', name: 'Fen', icon: 'wind' },
+  { id: 'tv', name: 'Düz ekranlı televizor', icon: 'tv' },
+  { id: 'electronic-locks', name: 'Ələktron kilidlər', icon: 'lock' }
+];
+
+export const windowViews: WindowView[] = [
+  { id: 'city-view', name: 'Şəhər mənzərəsi', icon: 'building' },
+  { id: 'pool-view', name: 'Hovuz mənzərəsi', icon: 'waves' }
+];
 
 export const navigationItems = [
   { id: 'home', label: 'Ana Səhifə', href: '/' },

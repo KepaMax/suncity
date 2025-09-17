@@ -1,19 +1,11 @@
+
 'use client';
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
-import { Icon } from "@iconify/react/dist/iconify.js";
 import Footer from "@/components/Footer";
 
 export default function ReservationPage() {
-  const [isNavbarVisible, setIsNavbarVisible] = useState(false);
-  const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-  const [currentSlide, setCurrentSlide] = useState(0);
-
-  const toggleDrawer = () => {
-    setIsDrawerOpen(!isDrawerOpen);
-  };
 
   return (
     <>
@@ -141,9 +133,11 @@ export default function ReservationPage() {
               Daha 1 nömrə lazımdır +
             </button>
             <div className="relative flex flex-row items-center order-1 sm:order-2">
-              <button className="bg-[#C6BFB2] rounded-full hover:bg-[#5D4E37] text-white font-semibold w-[70px] h-[70px] sm:w-[80px] sm:h-[80px] md:w-[90px] md:h-[90px] transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:scale-105">
-                <span className="text-sm sm:text-base md:text-lg">Axtar</span>
-              </button>
+              <Link href="/reservation/room-select">
+                <button className="bg-[#C6BFB2] rounded-full hover:bg-[#5D4E37] text-white font-semibold w-[70px] h-[70px] sm:w-[80px] sm:h-[80px] md:w-[90px] md:h-[90px] transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:scale-105">
+                  <span className="text-sm sm:text-base md:text-lg">Axtar</span>
+                </button>
+              </Link>
               <div className="ml-2 sm:ml-4">
                 <svg className="w-4 h-4 sm:w-5 sm:h-5 md:w-6 md:h-6 text-[#C6BFB2]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd" />
